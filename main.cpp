@@ -76,7 +76,7 @@ int main()
 
 	delete pmax;
 	delete pmin;
-	delete pnumberList;
+	delete[] pnumberList;
 	pmax = pmin = pnumberList = nullptr;
 
 	//----------------------------------------------------------------------------
